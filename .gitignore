@@ -1,0 +1,36 @@
+dist
+.wrangler
+.output
+.vercel
+.netlify
+.vinxi
+app.config.timestamp_*.js
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Bun artifacts
+/bun.lockb
+/.bun
+/dist
+/build
+
+# SolidJS/Vite
+/.vite
+
+# Dependencies
+/node_modules
+
+# Environment
+.env
+.env*.local
+
+# IDEs and editors
+/.idea
+.vscode/
+.project
+.classpath
+*.launch
+.settings/
+

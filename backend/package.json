@@ -1,0 +1,15 @@
+{
+	"name": "slippi-postgame",
+	"module": "index.ts",
+	"type": "module",
+	"private": true,
+	"devDependencies": {
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	},
+	"dependencies": {
+		"@slippi/slippi-js": "^7.1.0"
+	}
+}
